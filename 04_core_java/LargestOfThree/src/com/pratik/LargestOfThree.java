@@ -1,17 +1,17 @@
 package com.pratik;
 
-public class FibonacciSeries {
+public class LargestOfThree {
     public static void main(String[] args) {
-        int n = 10;
-        int a = 0;
-        int b = 1;
+        int a = 10;
+        int b = 25;
+        int c = 15;
 
-        for (int i = 1; i <= n; i++) {
-            System.out.print(a + " ");
-
-            int next = a + b;
-            a = b;
-            b = next;
+        if (a >= b && a >= c) {
+            System.out.println(a + " is largest");
+        } else if (b >= a && b >= c) {
+            System.out.println(b + " is largest");
+        } else {
+            System.out.println(c + " is largest");
         }
     }
 }
